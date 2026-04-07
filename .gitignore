@@ -1,0 +1,17 @@
+# Exploration artifacts (generated per-run, not tracked)
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Ollama models (local)
+models/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
